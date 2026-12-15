@@ -77,3 +77,8 @@ python3 "$SKILL_DIR/scripts/check.py" --input /input --output /app/output --work
 ## 4. 异常
 PDF 无文本层、字体缺失、渲染器不可用、模板槽位不足、图注与来源冲突：按 `REFERENCE.md` 降级清单处理并写入 `uncertainty`，不得伪造数据或预览。
  
+
+
+## 使用增益与核心创新点（对比基础 Agent）
+- **质量与效率增益**：相比基础 Agent 按直觉罗列章节、缺少听众与时间分配，本 Skill 基于讲稿结构审计（`audit_deck.py` / `audit_outputs.py`）确保每页论断有据、叙事连贯。
+- **核心创新**：证据映射驱动的汇报大纲组织与多脚本协同校验。
